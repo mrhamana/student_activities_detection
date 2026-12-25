@@ -1,4 +1,3 @@
-# 5th Semester Project
 
 ## Abstract
 
