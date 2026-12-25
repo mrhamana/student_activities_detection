@@ -1,0 +1,15 @@
+# Ignore everything, then allow only source code.
+*
+!*/
+!.gitignore
+!*.py
+
+# Never commit these, even if they contain .py files.
+data/
+venv/
+.venv/
+__pycache__/
+
+# Private NVR login.
+local_settings.py
+study_material
