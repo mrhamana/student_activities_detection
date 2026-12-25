@@ -3,6 +3,7 @@
 !*/
 !.gitignore
 !*.py
+!*.md
 
 # Never commit these, even if they contain .py files.
 data/
